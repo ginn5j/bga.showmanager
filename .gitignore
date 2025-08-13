@@ -2,3 +2,5 @@
 .DS_Store
 img
 test_queries.sql
+_ide_helper.php
+bga-framework.d.ts
